@@ -1,0 +1,2 @@
+Anna;Smith;19;ONU;8.700000
+Max;Ivanov;20;ONPU;9.100000
